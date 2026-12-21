@@ -13,7 +13,9 @@ disable-model-invocation: true
 
 ## Purpose
 
-Generate the boilerplate table-driven test frameworks for the specified callable. Covering the test case struct, table and runner.
+Generate the boilerplate test frameworks for the specified callable. 
+Where sets of tests that can be co-located in the same framework use table driven tests. Covering the test case struct, table and runner.
+For any standalone tests that cannot be co-located with other tests use a standard test setup.
 Do not write any actual test cases. This skill produces the skeleton for the user to fill in.
 
 ## Local Test Guidance

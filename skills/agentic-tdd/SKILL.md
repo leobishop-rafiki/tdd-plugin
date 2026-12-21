@@ -17,6 +17,5 @@ Always check for coding standards in `AGENTS.MD`, `CLAUDE.MD`, existing skills, 
 
 Execute the following pre-existing skills in order:
 1. `test-review`
-2. `scaffold-test`
-3. `add-test-cases`
-4. `implement-dd`
+2. `add-tests`
+3. `implement-dd`
