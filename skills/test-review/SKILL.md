@@ -61,10 +61,10 @@ Brief bullet list of the behavioural permutations already tested. No need to be 
 
 ### Gaps
 
-A numbered list, for each group permutation:
-- **Group**: the through line linking the group ([Unit|Integration])
+A numbered list, numbered for each group and permutation:
+1. **Group**: the through line linking the group ([Unit|Integration])
   For each test case:
-  - **Permutation**: the specific untested behaviour/input state
+  1. **Permutation**: the specific untested behaviour/input state
   If this is a new or updated test case define the following:
     - **Why it matters**: what could break silently without this test
     - **Proposed test case**: a short description or pseudocode/skeleton (name, setup, expected outcome)
