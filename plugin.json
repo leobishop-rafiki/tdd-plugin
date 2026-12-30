@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "TDD",
+  "name": "test-driven-development",
   "description": "Leo's collection of TDD skills.",
   "version": "1.0.0",
   "author": { "name": "Leo Bishop" }
